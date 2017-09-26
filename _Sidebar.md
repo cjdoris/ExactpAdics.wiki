@@ -1,0 +1,6 @@
+[Home]()
+[Index]()
+[New types]()
+[Exact p-adic fields]()
+[Univariate polynomials]()
+[Multivariate polynomials]()
